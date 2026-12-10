@@ -1,3 +1,11 @@
+## [1.0.1](https://github.com/linz/landonline-nr-tag-improver/compare/v1.0.0...v1.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **ci:** install nr1 CLI without apt-key ([#30](https://github.com/linz/landonline-nr-tag-improver/issues/30)) ([9257260](https://github.com/linz/landonline-nr-tag-improver/commit/92572600987005f3593a7877cf39d581972dd87b))
+* stop installing unpublished nr1 peer dependency ([#24](https://github.com/linz/landonline-nr-tag-improver/issues/24)) ([d0bdce6](https://github.com/linz/landonline-nr-tag-improver/commit/d0bdce651bdb4169af8a2b160d588c192ed6844c))
+
 # 1.0.0 (2025-03-30)
 
 
