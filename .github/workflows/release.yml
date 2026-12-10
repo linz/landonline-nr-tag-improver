@@ -29,7 +29,12 @@ jobs:
         run: npm ci
 
       - name: Install NR1 CLI
-        run: curl -s https://cli.nr-ext.net/installer.sh | sudo bash
+        run: |
+          # apt-key was removed from ubuntu-26.04; use a signed-by keyring instead of the NR1 installer script
+          curl -fsSL https://cli.nr-ext.net/release.key | sudo tee /usr/share/keyrings/newrelic-cli.asc > /dev/null
+          echo "deb [signed-by=/usr/share/keyrings/newrelic-cli.asc] https://cli.nr-ext.net/deb/ /" | sudo tee /etc/apt/sources.list.d/newrelic-cli.list > /dev/null
+          sudo apt-get update
+          sudo apt-get install -y nr1
 
       - name: NR1 Nerdpack Build
         run: |
